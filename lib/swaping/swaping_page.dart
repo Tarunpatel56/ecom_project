@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:introduction_screen/introduction_screen.dart';
+import 'package:sizer/sizer.dart';
 import '../login/login_page.dart';
 
 class SwapingPage extends StatefulWidget {
@@ -18,14 +19,14 @@ class _SwapingPageState extends State<SwapingPage> {
           PageViewModel(
             title: '',
             bodyWidget: SizedBox(
-              height: MediaQuery.sizeOf(context).height * 0.7,
+              height: 100.h * 0.7,
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Image.asset("assets/fashionshop.png"),
                   Text(
                     'Choose Products',
-                    style: TextStyle(fontSize: 30, color: Colors.black),
+                    style: TextStyle(fontSize: 30.px, color: Colors.black),
                   ),
                   Text(
                     'Amet minim mollit non deserunt ullamco est  \n sit aliqua dolor do amet sint. Velit officia \n consequat duis enim velit mollit.',
